@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hello, I'm Abhinav!
 
-<!--
-**techabhinavastromishra/techabhinavastromishra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌟 I'm a spiritual technologist, passionate about blending ancient astrology with modern automation.
 
-Here are some ideas to get you started:
+## 🔧 My Skills:
+- 🪐 Astrology Tools & Consulting
+- 🧠 Google Apps Script & Blogger API
+- 📝 SEO-friendly Blogging (English + Hindi)
+- 🤖 Automation & AI Integrations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects:
+- 🔮 Auto Horoscope Poster (Sheets + Blogger)
+- 🛠️ Jira-style Ticket Dashboard (Mock)
+- 📅 Panchang Widget (Real-Time Update)
+
+## 🌐 Find me online:
+- Blog: https://astrowisdomtechwires.blogspot.com/
+- Email: connectabhinavmishra@gmail.com
+
+---
+⚡ “I use code to automate cosmic wisdom.”  
